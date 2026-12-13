@@ -5,14 +5,35 @@ import { CAR_MODELS } from '~/data/autoData'
 const selectedCarId = ref('zeekr-001')
 const activeCar = computed(() => CAR_MODELS.find(c => c.id === selectedCarId.value) || CAR_MODELS[0]!)
 
+const extraOptions = [
+  { id: 'rus', label: 'Перевод меню, приборки и HUD' },
+  { id: 'nav', label: '2GIS (Сергек) + Яндекс Навигатор + YouTube' },
+  { id: 'carplay', label: 'Apple CarPlay / Android Auto' },
+  { id: 'sim', label: 'Впайка SIM-карты 4G/LTE' },
+  { id: 'ma', label: 'Активация / передача Master Account' }
+]
+const selectedTasks = ref<string[]>(['rus', 'nav'])
+
+const toggleTask = (id: string) => {
+  if (selectedTasks.value.includes(id)) {
+    selectedTasks.value = selectedTasks.value.filter(t => t !== id)
+  } else {
+    selectedTasks.value = [...selectedTasks.value, id]
+  }
+}
+
 const whatsappBookingUrl = computed(() => {
+  const chosenLabels = extraOptions
+    .filter(opt => selectedTasks.value.includes(opt.id))
+    .map(opt => opt.label)
+  const tasksLine = chosenLabels.length ? chosenLabels.join(', ') : 'Русификация под ключ'
+
   const parts = [
     `Здравствуйте! Рассчитал стоимость на сайте justnice.me:`,
     `• Автомобиль: ${activeCar.value.name}`,
-    `• Услуга: Русификация под ключ (экраны, HUD, 2GIS, Яндекс, Сергек)`,
-    `• Время работы: ${activeCar.value.timeHours}`,
-    `• Итоговый расчет: ${activeCar.value.price.toLocaleString('ru-RU')} тг.`,
-    `Подскажите, когда можно записаться на русификацию?`
+    `• Задачи: ${tasksLine}`,
+    `• Базовая цена на сайте: от ${activeCar.value.price.toLocaleString('ru-RU')} тг`,
+    `Фото экрана с текущей версией системы прикреплю ниже. Подскажите точную цену и время?`
   ].join('\n')
 
   return `https://wa.me/77772389939?text=${encodeURIComponent(parts)}`
@@ -89,35 +110,35 @@ useHead({
           <div class="flex flex-col justify-between border-t md:border-t-0 md:border-l border-[#e5e5e5] pt-8 md:pt-0 md:pl-10">
             <div>
               <div class="text-xs font-bold uppercase tracking-wider text-black mb-4">
-                2. Что входит в русификацию
+                2. Отметьте нужные работы
               </div>
 
-              <div class="space-y-3 bg-[#fafafa] border border-[#e5e5e5] p-5 mb-6 text-xs text-[#333333]">
-                <div class="flex items-start gap-2.5">
-                  <span class="text-[#f50537] font-bold">✓</span>
-                  <span><strong>Полная русификация экранов:</strong> щиток приборов, мультимедиа, проекция HUD.</span>
-                </div>
-                <div class="flex items-start gap-2.5">
-                  <span class="text-[#f50537] font-bold">✓</span>
-                  <span><strong>Лицензионные карты:</strong> 2GIS Алматы и Яндекс Навигатор с Алисой.</span>
-                </div>
-                <div class="flex items-start gap-2.5">
-                  <span class="text-[#f50537] font-bold">✓</span>
-                  <span><strong>Камеры Сергек:</strong> предупреждение о камерах контроля скорости и полосах Bus Lane.</span>
-                </div>
-                <div class="flex items-start gap-2.5">
-                  <span class="text-[#f50537] font-bold">✓</span>
-                  <span><strong>Гарантия 12 месяцев:</strong> дилерская безопасность, снятие полного заводского бэкапа.</span>
-                </div>
+              <div class="space-y-2 mb-6">
+                <label
+                  v-for="opt in extraOptions"
+                  :key="opt.id"
+                  class="flex items-center gap-3 p-3 border cursor-pointer transition-colors text-xs"
+                  :class="selectedTasks.includes(opt.id) ? 'border-black bg-[#fafafa] font-semibold text-black' : 'border-[#e5e5e5] bg-white text-[#555555]'"
+                >
+                  <input
+                    type="checkbox"
+                    :checked="selectedTasks.includes(opt.id)"
+                    @change="toggleTask(opt.id)"
+                    class="accent-black h-4 w-4 shrink-0"
+                  />
+                  <span>{{ opt.label }}</span>
+                </label>
               </div>
             </div>
 
             <div class="p-6 bg-[#f7f7f7] border border-[#e5e5e5]">
-              <div class="text-xs uppercase font-medium text-[#777777]">Итоговая стоимость под ключ</div>
+              <div class="text-xs uppercase font-medium text-[#777777]">Базовая русификация (софт)</div>
               <div class="text-3xl font-extrabold text-black tracking-tight my-1">
-                {{ activeCar.price.toLocaleString('ru-RU') }} тг
+                от {{ activeCar.price.toLocaleString('ru-RU') }} тг
               </div>
-              <p class="text-xs text-[#777777] font-light mb-4">Автомобиль: {{ activeCar.name }}</p>
+              <p class="text-xs text-[#777777] font-light mb-4">
+                {{ activeCar.name }} · {{ activeCar.timeHours }}. Доп. опции (CarPlay, SIM, MA) уточняются по фото версии ПО.
+              </p>
 
               <a
                 :href="whatsappBookingUrl"

@@ -150,7 +150,7 @@ useHead({
     <section class="relative bg-[#050608] text-white overflow-hidden border-b border-[#222222]">
       <div class="absolute inset-0 z-0">
         <img
-          src="/images/hero-car.jpg"
+          src="/images/hero-car.webp"
           alt="Luxury Electric Vehicle"
           class="w-full h-full object-cover object-center opacity-45 md:opacity-60"
         />
@@ -308,20 +308,23 @@ useHead({
       </div>
     </section>
 
-    <!-- 2.5 POPULAR MODEL PAGES IN KAZAKHSTAN -->
+    <!-- 2.5 SPECIALIZED SERVICES & CHECKER -->
     <section id="popular-models" class="scroll-mt-24 py-14 bg-[#fafafa] border-b border-[#f0f0f0]">
       <div class="container-audi">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
-            <span class="text-xs font-semibold tracking-widest text-[#f50537] uppercase">Отдельные страницы моделей</span>
-            <h2 class="title-sm text-black mt-1">Популярные модели в Казахстане</h2>
+            <span class="text-xs font-semibold tracking-widest text-[#f50537] uppercase">Отдельные услуги</span>
+            <h2 class="title-sm text-black mt-1">Дооснащение и прошивка в Алматы</h2>
           </div>
-          <p class="text-xs text-[#666666] font-light max-w-md">
-            Узнайте условия, ориентировочную стоимость и список возможностей русификации для вашей модели.
-          </p>
+          <NuxtLink
+            to="/check"
+            class="text-xs font-bold uppercase tracking-wider text-black border border-black px-4 py-2.5 hover:bg-black hover:text-white transition-colors self-start md:self-auto"
+          >
+            Проверить прошивку и чип авто →
+          </NuxtLink>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <NuxtLink
             v-for="model in MODEL_PAGES"
             :key="model.slug"

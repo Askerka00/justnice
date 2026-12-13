@@ -27,7 +27,7 @@ onUnmounted(() => {
       <!-- Brand Logo -->
       <NuxtLink to="/" class="flex items-center gap-3 h-opacity">
         <img
-          src="/images/logo-flow.jpg"
+          src="/images/logo-flow.webp"
           alt="JUSTNICE Emblem"
           class="h-9 w-9 object-cover rounded-none border border-white/20 shadow-sm"
         />
@@ -38,13 +38,13 @@ onUnmounted(() => {
       </NuxtLink>
 
       <!-- Desktop Nav Menu -->
-      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
-        <a href="#models" class="h-opacity py-2 transition-opacity">Модельный ряд</a>
-        <a href="#calculator" class="h-opacity py-2 transition-opacity">Калькулятор</a>
-        <a href="#technologies" class="h-opacity py-2 transition-opacity">О русификации</a>
-        <a href="#process" class="h-opacity py-2 transition-opacity">Регламент</a>
-        <a href="#faq" class="h-opacity py-2 transition-opacity">FAQ</a>
-        <a href="#contacts" class="h-opacity py-2 transition-opacity">Контакты</a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+        <NuxtLink to="/#models" class="h-opacity py-2 transition-opacity">Модельный ряд</NuxtLink>
+        <NuxtLink to="/calculator" class="h-opacity py-2 transition-opacity">Калькулятор</NuxtLink>
+        <NuxtLink to="/check" class="h-opacity py-2 transition-opacity text-[#f50537] font-semibold">Проверка ПО</NuxtLink>
+        <NuxtLink to="/#technologies" class="h-opacity py-2 transition-opacity">О русификации</NuxtLink>
+        <NuxtLink to="/#faq" class="h-opacity py-2 transition-opacity">FAQ</NuxtLink>
+        <NuxtLink to="/#contacts" class="h-opacity py-2 transition-opacity">Контакты</NuxtLink>
       </nav>
 
       <!-- Right: Phone & Audi-style Outline Button -->

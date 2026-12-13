@@ -1,0 +1,29 @@
+# JUSTNICE AutoTech — Русификация и прошивка китайских авто в Алматы
+
+> JUSTNICE AutoTech (https://www.justnice.me/) — сервис программной адаптации, русификации и дооснащения китайских электромобилей и гибридов в Алматы (Zeekr, Li Auto, Geely Monjaro, BYD, Changan, Deepal, Tank, Hongqi).
+
+## Основные услуги
+- Полная русификация центрального экрана, приборной панели и HUD-проекции.
+- Установка Apple CarPlay и Android Auto на китайские автомобили.
+- Впайка физической казахстанской SIM-карты 4G/LTE в блок T-Box.
+- Активация, перепривязка и восстановление Master Account (+86, eSender).
+- Установка лицензионного 2GIS с камерами «Сергек», Яндекс Навигатора с Алисой, YouTube и RuStore.
+
+## Инструменты и ключевые страницы
+- [Калькулятор стоимости русификации](https://www.justnice.me/calculator): выбор модели и нужных опций (перевод, 2GIS, CarPlay, SIM, Master Account).
+- [Проверка прошивки и чипсета 2026](https://www.justnice.me/check): проверка процессора (Snapdragon 8155 / 8295), актуальных версий ПО, совместимости с CarPlay и SIM.
+- [Установка CarPlay и Android Auto](https://www.justnice.me/models/carplay)
+- [Пайка SIM-карты 4G и интернет T-Box](https://www.justnice.me/models/sim-internet)
+- [Активация Master Account](https://www.justnice.me/models/master-account)
+- [Установка 2GIS и Яндекс Навигатора](https://www.justnice.me/models/navigation)
+
+## Популярные марки
+- [Русификация Zeekr 001 / 007 / X / 7X](https://www.justnice.me/brands/zeekr)
+- [Прошивка LiXiang (Li Auto) L6 / L7 / L8 / L9](https://www.justnice.me/brands/lixiang)
+- [Русификация Geely Monjaro 2024–2026](https://www.justnice.me/brands/geely-monjaro)
+- [Русификация BYD Song Plus / Han / Destroyer 05](https://www.justnice.me/brands/byd)
+- [Русификация Changan UNI-K / UNI-Z / Q05](https://www.justnice.me/brands/changan)
+
+## Контакты
+- Город: Алматы, Казахстан (выезд и приём по записи, 09:00–21:00)
+- Телефон / WhatsApp: +7 777 238 99 39

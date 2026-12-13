@@ -13,14 +13,12 @@ const prerenderRoutes = [
   '/brands/hongqi',
   '/brands/chevrolet-monza',
   '/brands/hyundai-kia',
-  '/models/li-auto',
-  '/models/zeekr',
-  '/models/geely-monjaro',
-  '/models/changan',
-  '/models/byd',
-  '/models/deepal',
+  '/models/carplay',
   '/models/sim-internet',
+  '/models/master-account',
+  '/models/navigation',
   '/calculator',
+  '/check',
   '/sitemap.xml',
   '/robots.txt'
 ];
@@ -51,12 +49,12 @@ export default defineNuxtConfig({
         { property: 'og:site_name', content: 'JUSTNICE — Профессиональная русификация китайских авто в Алматы' },
         { property: 'og:locale', content: 'ru_KZ' },
         { property: 'og:type', content: 'website' },
-        { property: 'og:image', content: 'https://justnice.me/images/hero-car.jpg' },
+        { property: 'og:image', content: 'https://www.justnice.me/images/hero-car.jpg' },
         { property: 'og:image:width', content: '1376' },
         { property: 'og:image:height', content: '768' },
         { property: 'og:image:alt', content: 'JUSTNICE AutoTech — Русификация китайских авто в Алматы' },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:image', content: 'https://justnice.me/images/hero-car.jpg' }
+        { name: 'twitter:image', content: 'https://www.justnice.me/images/hero-car.jpg' }
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },

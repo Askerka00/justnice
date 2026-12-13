@@ -22,7 +22,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 120000,
     timeHours: '1.5–2 часа',
     chipset: 'Qualcomm Snapdragon 8155 / 8295',
-    image: '/images/cars/zeekr-001.jpg',
+    image: '/images/cars/zeekr-001.webp',
     features: [
       'Полный перевод центрального экрана и HUD проекции',
       'Установка лицензионного 2GIS с предупреждением о камерах «Сергек»',
@@ -41,7 +41,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 130000,
     timeHours: '2 часа',
     chipset: 'Qualcomm Snapdragon 8295',
-    image: '/images/cars/zeekr-001.jpg',
+    image: '/images/cars/zeekr-001.webp',
     features: [
       'Локализация Zeekr OS на русский язык',
       'Перевод приборной панели, дисплея и проекции',
@@ -60,7 +60,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 140000,
     timeHours: '2–2.5 часа',
     chipset: 'Dual Qualcomm Snapdragon 8155 / 8295',
-    image: '/images/cars/lixiang-l9.jpg',
+    image: '/images/cars/lixiang-l9.webp',
     features: [
       'Перевод всех дисплеев: рулевой, центральный, пассажирский и потолочный',
       'Адаптация Li OS под русский язык без зависаний',
@@ -79,7 +79,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 45000,
     timeHours: '45–60 минут',
     chipset: 'DiLink 4.0 / 5.0',
-    image: '/images/cars/byd-song-plus.jpg',
+    image: '/images/cars/byd-song-plus.webp',
     features: [
       'Полная русификация поворотного экрана DiLink',
       'Разблокировка свободного инсталлятора APK',
@@ -98,7 +98,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 65000,
     timeHours: '1–1.5 часа',
     chipset: 'Geely Galaxy OS / Qualcomm 8155',
-    image: '/images/cars/geely-monjaro.jpg',
+    image: '/images/cars/geely-monjaro.webp',
     features: [
       'Перевод всех 3-х мониторов передней панели',
       'Голосовой помощник на русском языке',
@@ -117,7 +117,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 40000,
     timeHours: '40–50 минут',
     chipset: 'Changan Smart Cockpit / Qiyuan OS',
-    image: '/images/cars/changan-uni-k.jpg',
+    image: '/images/cars/changan-uni-k.webp',
     features: [
       'Русификация приборного щитка и мультимедиа',
       'Инсталляция 2GIS и Яндекс с оповещением о камерах «Сергек»',
@@ -136,7 +136,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 95000,
     timeHours: '1.5 часа',
     chipset: 'Denso / Toyota Smart Connect',
-    image: '/images/cars/toyota-camry.jpg',
+    image: '/images/cars/toyota-camry.webp',
     features: [
       'Перевод меню приборной панели и мультимедиа',
       'Перевод шкал в км/ч, литры/100 км, градусы °C',
@@ -155,7 +155,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 60000,
     timeHours: '1 час',
     chipset: 'Qualcomm Snapdragon 8155 / Deepal OS',
-    image: '/images/cars/deepal-s07.jpg',
+    image: '/images/cars/deepal-s07.webp',
     features: [
       'Полная русификация мультимедиа и приборного дисплея',
       'Установка 2GIS и Яндекс Навигатора с камерами «Сергек»',
@@ -174,7 +174,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 70000,
     timeHours: '1.5 часа',
     chipset: 'Qualcomm 8155 / GWM Coffee OS',
-    image: '/images/cars/tank-500.jpg',
+    image: '/images/cars/tank-500.webp',
     features: [
       'Полная прошивка мультимедиа и щитка приборов на русский язык',
       'Установка Яндекс Навигатора, 2GIS и антирадара',
@@ -193,7 +193,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 65000,
     timeHours: '1 час',
     chipset: 'Hongqi Smart System',
-    image: '/images/cars/hongqi-eqm5.jpg',
+    image: '/images/cars/hongqi-eqm5.webp',
     features: [
       'Русификация главного экрана и системных настроек',
       'Установка 2GIS, Яндекс, YouTube и интернет-радио',
@@ -212,7 +212,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 40000,
     timeHours: '40–50 минут',
     chipset: 'SAIC-GM MyLink',
-    image: '/images/cars/chevrolet-monza.jpg',
+    image: '/images/cars/chevrolet-monza.webp',
     features: [
       'Русификация сдвоенного дисплея приборки и мультимедиа',
       'Активация проводного и беспроводного Apple CarPlay / Android Auto',
@@ -231,7 +231,7 @@ export const CAR_MODELS: CarModel[] = [
     price: 50000,
     timeHours: '1 час',
     chipset: 'Mobis Standard-class Gen5W / ccNC',
-    image: '/images/cars/hyundai-palisade.jpg',
+    image: '/images/cars/hyundai-palisade.webp',
     features: [
       'Перевод корейских и американских авто на чистый русский язык',
       'Русификация приборной панели, климата и мультимедиа',

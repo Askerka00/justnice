@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/models/zeekr", "destination": "/brands/zeekr", "permanent": true },
+    { "source": "/models/li-auto", "destination": "/brands/lixiang", "permanent": true },
+    { "source": "/models/geely-monjaro", "destination": "/brands/geely-monjaro", "permanent": true },
+    { "source": "/models/changan", "destination": "/brands/changan", "permanent": true },
+    { "source": "/models/byd", "destination": "/brands/byd", "permanent": true },
+    { "source": "/models/deepal", "destination": "/brands/deepal", "permanent": true }
+  ]
+}

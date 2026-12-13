@@ -5,7 +5,7 @@
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between pb-8 gap-6 border-b border-[#222222]">
         <NuxtLink to="/" class="flex items-center gap-3">
           <img
-            src="/images/logo-flow.jpg"
+            src="/images/logo-flow.webp"
             alt="JUSTNICE Emblem"
             class="h-8 w-8 object-cover border border-white/20"
           />
@@ -14,12 +14,12 @@
         </NuxtLink>
 
         <div class="flex flex-wrap items-center gap-6 text-sm text-[#cccccc]">
-          <a href="#models" class="h-opacity transition-opacity">Модельный ряд</a>
-          <a href="#calculator" class="h-opacity transition-opacity">Калькулятор</a>
-          <a href="#technologies" class="h-opacity transition-opacity">О русификации</a>
-          <a href="#process" class="h-opacity transition-opacity">Регламент</a>
-          <a href="#faq" class="h-opacity transition-opacity">FAQ</a>
-          <a href="#contacts" class="h-opacity transition-opacity">Контакты</a>
+          <NuxtLink to="/#models" class="h-opacity transition-opacity">Модельный ряд</NuxtLink>
+          <NuxtLink to="/calculator" class="h-opacity transition-opacity">Калькулятор</NuxtLink>
+          <NuxtLink to="/check" class="h-opacity transition-opacity">Проверка прошивки</NuxtLink>
+          <NuxtLink to="/#technologies" class="h-opacity transition-opacity">О русификации</NuxtLink>
+          <NuxtLink to="/#faq" class="h-opacity transition-opacity">FAQ</NuxtLink>
+          <NuxtLink to="/#contacts" class="h-opacity transition-opacity">Контакты</NuxtLink>
         </div>
       </div>
 
@@ -38,6 +38,11 @@
           <NuxtLink to="/brands/hyundai-kia" class="hover:text-white underline transition-colors">Русификация Hyundai & Kia (Корея / США)</NuxtLink>
           <NuxtLink to="/brands/lixiang" class="hover:text-white underline transition-colors">Прошивка LiXiang L6 / L7 / L8 / L9</NuxtLink>
           <NuxtLink to="/brands/byd" class="hover:text-white underline transition-colors">Русификация BYD Song Plus / Han / Seal</NuxtLink>
+          <NuxtLink to="/models/carplay" class="hover:text-white underline transition-colors">Установка CarPlay и Android Auto</NuxtLink>
+          <NuxtLink to="/models/sim-internet" class="hover:text-white underline transition-colors">Впайка SIM-карты 4G и T-Box</NuxtLink>
+          <NuxtLink to="/models/master-account" class="hover:text-white underline transition-colors">Мастер-аккаунт (Master Account)</NuxtLink>
+          <NuxtLink to="/models/navigation" class="hover:text-white underline transition-colors">Установка 2GIS и Яндекс Навигатора</NuxtLink>
+          <NuxtLink to="/check" class="hover:text-white underline transition-colors">Проверка прошивки и чипа авто</NuxtLink>
         </div>
       </div>
 
